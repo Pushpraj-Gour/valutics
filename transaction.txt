@@ -1,0 +1,5 @@
+income|34.0|a|
+income|921.212|b|
+expense|93.0|c|
+expense|332.0|c|
+income|322.0|a|
